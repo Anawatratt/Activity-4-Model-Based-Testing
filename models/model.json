@@ -1,0 +1,67 @@
+{
+  "models": [
+    {
+      "name": "LoginModel",
+      "generator": "random(edge_coverage(100))",
+      "startElementId": "v_LoggedOut",
+
+      "vertices": [
+        { "id": "v_LoggedOut", "name": "LoggedOut" },
+        { "id": "v_LoggedIn", "name": "LoggedIn" },
+        { "id": "v_LoginFailed", "name": "LoginFailed" },
+        { "id": "v_Locked", "name": "Locked" }
+      ],
+
+      "edges": [
+        {
+          "id": "e_validLogin",
+          "name": "enterValidCredentials",
+          "sourceVertexId": "v_LoggedOut",
+          "targetVertexId": "v_LoggedIn"
+        },
+        {
+          "id": "e_invalidLogin",
+          "name": "enterInvalidCredentials",
+          "sourceVertexId": "v_LoggedOut",
+          "targetVertexId": "v_LoginFailed"
+        },
+        {
+          "id": "e_retryInvalid",
+          "name": "retryInvalidCredentials",
+          "sourceVertexId": "v_LoginFailed",
+          "targetVertexId": "v_LoginFailed"
+        },
+        {
+          "id": "e_retryValid",
+          "name": "retryValidCredentials",
+          "sourceVertexId": "v_LoginFailed",
+          "targetVertexId": "v_LoggedIn"
+        },
+        {
+          "id": "e_exceedAttempts",
+          "name": "exceedMaxAttempts",
+          "sourceVertexId": "v_LoginFailed",
+          "targetVertexId": "v_Locked"
+        },
+        {
+          "id": "e_loginWhileLocked",
+          "name": "loginAttemptWhileLocked",
+          "sourceVertexId": "v_Locked",
+          "targetVertexId": "v_Locked"
+        },
+        {
+          "id": "e_resetAccount",
+          "name": "resetByAdmin",
+          "sourceVertexId": "v_Locked",
+          "targetVertexId": "v_LoggedOut"
+        },
+        {
+          "id": "e_logout",
+          "name": "logout",
+          "sourceVertexId": "v_LoggedIn",
+          "targetVertexId": "v_LoggedOut"
+        }
+      ]
+    }
+  ]
+}

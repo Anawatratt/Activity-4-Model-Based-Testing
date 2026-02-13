@@ -1,0 +1,87 @@
+[
+    {
+        "id": "v_start",
+        "modelName": "LoginModel",
+        "name": "v_Start"
+    },
+    {
+        "id": "e_open_app",
+        "modelName": "LoginModel",
+        "name": "e_OpenApp"
+    },
+    {
+        "id": "v_login_page",
+        "modelName": "LoginModel",
+        "name": "v_LoginPage"
+    },
+    {
+        "id": "e_invalid_login",
+        "modelName": "LoginModel",
+        "name": "e_InvalidLogin"
+    },
+    {
+        "id": "v_error",
+        "modelName": "LoginModel",
+        "name": "v_ErrorState"
+    },
+    {
+        "id": "e_too_many_failures",
+        "modelName": "LoginModel",
+        "name": "e_TooManyFailures"
+    },
+    {
+        "id": "v_locked_out",
+        "modelName": "LoginModel",
+        "name": "v_LockedOut"
+    },
+    {
+        "id": "e_wait_and_reset",
+        "modelName": "LoginModel",
+        "name": "e_WaitAndReset"
+    },
+    {
+        "id": "v_login_page",
+        "modelName": "LoginModel",
+        "name": "v_LoginPage"
+    },
+    {
+        "id": "e_valid_login",
+        "modelName": "LoginModel",
+        "name": "e_ValidLogin"
+    },
+    {
+        "id": "v_logged_in",
+        "modelName": "LoginModel",
+        "name": "v_LoggedIn"
+    },
+    {
+        "id": "e_logout",
+        "modelName": "LoginModel",
+        "name": "e_Logout"
+    },
+    {
+        "id": "v_login_page",
+        "modelName": "LoginModel",
+        "name": "v_LoginPage"
+    },
+    {
+        "id": "e_invalid_login",
+        "modelName": "LoginModel",
+        "name": "e_InvalidLogin"
+    },
+    {
+        "id": "v_error",
+        "modelName": "LoginModel",
+        "name": "v_ErrorState"
+    },
+    {
+        "id": "e_retry",
+        "modelName": "LoginModel",
+        "name": "e_Retry"
+    },
+    {
+        "id": "v_login_page",
+        "modelName": "LoginModel",
+        "name": "v_LoginPage"
+    }
+]
